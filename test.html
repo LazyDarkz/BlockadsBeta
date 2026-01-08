@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blockads Test</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; }
+        .test-section { margin: 20px 0; padding: 20px; border: 1px solid #ccc; }
+        .blocked { background-color: #ffe6e6; }
+        .allowed { background-color: #e6ffe6; }
+    </style>
+    <!-- Test CSS blocking -->
+    <link rel="stylesheet" href="https://doubleclick.net/ads.css">
+</head>
+<body>
+    <h1>Blockads Proxy Test</h1>
+    
+    <div class="test-section allowed">
+        <h2>Nội dung hợp lệ (không bị chặn)</h2>
+        <p>Nội dung này sẽ tải bình thường.</p>
+    </div>
+    
+    <div class="test-section blocked">
+        <h2>Test JavaScript Ad Blocking</h2>
+        <script src="https://doubleclick.net/ad.js"></script>
+        <p>Script trên sẽ bị chặn bởi Blockads proxy.</p>
+    </div>
+    
+    <div class="test-section blocked">
+        <h2>Test Image Ad Blocking</h2>
+        <img src="https://googlesyndication.com/pagead/img.jpg" alt="Quảng cáo">
+        <p>Ảnh quảng cáo trên sẽ bị chặn.</p>
+    </div>
+    
+    <div class="test-section blocked">
+        <h2>Test Tracking Script</h2>
+        <script src="https://google-analytics.com/analytics.js"></script>
+        <p>Script tracking sẽ bị chặn.</p>
+    </div>
+    
+    <div class="test-section allowed">
+        <h2>Test Normal Content</h2>
+        <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+        <p>Script hợp lệ sẽ tải bình thường.</p>
+    </div>
+</body>
+</html>
